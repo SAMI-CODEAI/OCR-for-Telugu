@@ -17,4 +17,7 @@ dependencies = [
     "playwright>=1.55.0",
     "pyarrow>=22.0.0",
     "pytesseract>=0.3.13",
+    "tensorflow",
+    "opencv-python",
+    "tf-keras",
 ]
